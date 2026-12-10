@@ -1,4 +1,4 @@
 {
-	"Normal": {"source": "StarMan.mp3", "loop": 0.0},
-	"Hurry": {"source": "StarManHurry.mp3", "loop": 0.0}
+	"Normal": {"source": "StarMan.ogg", "loop": 2.6},
+	"Hurry": {"source": "StarMan.ogg", "loop": 2.6}
 }
